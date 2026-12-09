@@ -1,0 +1,146 @@
+[
+ {
+  "block": "e1",
+  "seed": 2026,
+  "name": "ACE-SQP",
+  "time": 0.8826775550842285
+ },
+ {
+  "block": "e1",
+  "seed": 2026,
+  "name": "ACE-SQP",
+  "time": 1.029965877532959
+ },
+ {
+  "block": "e1",
+  "seed": 2026,
+  "name": "ACE-IP",
+  "time": 13.52182936668396
+ },
+ {
+  "block": "e1",
+  "seed": 2026,
+  "name": "ACE-IP",
+  "time": 14.241647958755493
+ },
+ {
+  "block": "e1",
+  "seed": 6001,
+  "name": "ACE-SQP",
+  "time": 1.325084924697876
+ },
+ {
+  "block": "e1",
+  "seed": 6001,
+  "name": "ACE-SQP",
+  "time": 1.374204158782959
+ },
+ {
+  "block": "e1",
+  "seed": 6001,
+  "name": "ACE-IP",
+  "time": 18.749321937561035
+ },
+ {
+  "block": "e1",
+  "seed": 6001,
+  "name": "ACE-IP",
+  "time": 18.585337162017822
+ },
+ {
+  "block": "e1",
+  "seed": 6002,
+  "name": "ACE-SQP",
+  "time": 1.3205444812774658
+ },
+ {
+  "block": "e1",
+  "seed": 6002,
+  "name": "ACE-SQP",
+  "time": 1.3097691535949707
+ },
+ {
+  "block": "e1",
+  "seed": 6002,
+  "name": "ACE-IP",
+  "time": 19.401856184005737
+ },
+ {
+  "block": "e1",
+  "seed": 6002,
+  "name": "ACE-IP",
+  "time": 33.406349658966064
+ },
+ {
+  "block": "small",
+  "seed": 9601,
+  "name": "ACE-SQP",
+  "time": 4.441094398498535
+ },
+ {
+  "block": "small",
+  "seed": 9601,
+  "name": "ACE-SQP",
+  "time": 4.311110496520996
+ },
+ {
+  "block": "small",
+  "seed": 9601,
+  "name": "ACE-IP",
+  "time": 23.968186855316162
+ },
+ {
+  "block": "small",
+  "seed": 9601,
+  "name": "ACE-IP",
+  "time": 23.053579092025757
+ },
+ {
+  "block": "small",
+  "seed": 9602,
+  "name": "ACE-SQP",
+  "time": 2.570669412612915
+ },
+ {
+  "block": "small",
+  "seed": 9602,
+  "name": "ACE-SQP",
+  "time": 2.596749782562256
+ },
+ {
+  "block": "small",
+  "seed": 9602,
+  "name": "ACE-IP",
+  "time": 20.906195402145386
+ },
+ {
+  "block": "small",
+  "seed": 9602,
+  "name": "ACE-IP",
+  "time": 17.157476663589478
+ },
+ {
+  "block": "small",
+  "seed": 9603,
+  "name": "ACE-SQP",
+  "time": 2.1739161014556885
+ },
+ {
+  "block": "small",
+  "seed": 9603,
+  "name": "ACE-SQP",
+  "time": 1.9399762153625488
+ },
+ {
+  "block": "small",
+  "seed": 9603,
+  "name": "ACE-IP",
+  "time": 19.41348958015442
+ },
+ {
+  "block": "small",
+  "seed": 9603,
+  "name": "ACE-IP",
+  "time": 20.847126007080078
+ }
+]

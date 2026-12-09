@@ -1,0 +1,26 @@
+{
+ "ops": {
+  "SR-SMS-EMOA": {
+   "sbx_eta": 15,
+   "pm_eta": 5
+  },
+  "SMS-EMOA+S": {
+   "sbx_eta": 5,
+   "pm_eta": 5
+  }
+ },
+ "tuning_mean_hv": {
+  "SR-SMS-EMOA|{\"sbx_eta\": 5, \"pm_eta\": 5}": 1.0882353726068663,
+  "SR-SMS-EMOA|{\"sbx_eta\": 5, \"pm_eta\": 20}": 1.0883529968022985,
+  "SR-SMS-EMOA|{\"sbx_eta\": 15, \"pm_eta\": 5}": 1.0884070406774464,
+  "SR-SMS-EMOA|{\"sbx_eta\": 15, \"pm_eta\": 20}": 1.0880977965082343,
+  "SR-SMS-EMOA|{\"sbx_eta\": 30, \"pm_eta\": 5}": 1.0880812783362273,
+  "SR-SMS-EMOA|{\"sbx_eta\": 30, \"pm_eta\": 20}": 1.0883648841971005,
+  "SMS-EMOA+S|{\"sbx_eta\": 5, \"pm_eta\": 5}": 1.0609150824363927,
+  "SMS-EMOA+S|{\"sbx_eta\": 5, \"pm_eta\": 20}": 1.0600768908684575,
+  "SMS-EMOA+S|{\"sbx_eta\": 15, \"pm_eta\": 5}": 1.0579870910135576,
+  "SMS-EMOA+S|{\"sbx_eta\": 15, \"pm_eta\": 20}": 1.0565445586929374,
+  "SMS-EMOA+S|{\"sbx_eta\": 30, \"pm_eta\": 5}": 1.0552780721163453,
+  "SMS-EMOA+S|{\"sbx_eta\": 30, \"pm_eta\": 20}": 1.0557029961367652
+ }
+}
